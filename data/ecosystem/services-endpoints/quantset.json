@@ -1,0 +1,7 @@
+{
+  "name": "QuantSet",
+  "description": "Global stock prices across 67 countries, 36,000+ company financials, 127M+ SEC facts, and ETFs.",
+  "url": "https://quantset.dev",
+  "category": "services-endpoints",
+  "logo": "/logos/quantset.png"
+}
