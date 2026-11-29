@@ -1,0 +1,8 @@
+{
+  "name": "US Freight Carrier Risk Check",
+  "description": "Risk-checks US trucking carriers by USDOT/MC from daily FMCSA data; $0.50 USDC per check",
+  "url": "https://carrier-risk-agent.web.app/openapi.json",
+  "category": "services-endpoints",
+  "logo": "/logos/carrier-risk-check.svg",
+  "tags": ["freight", "trucking", "fmcsa", "carrier-vetting", "risk-scoring", "mcp", "a2a"]
+}
