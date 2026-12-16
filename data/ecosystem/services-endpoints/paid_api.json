@@ -1,0 +1,7 @@
+{
+  "name": "paid_api",
+  "description": "Hyperliquid perpetual funding ranking and top Polymarket markets by 24h volume with spreads, pay-per-call in USDC on Base via x402 ($0.005 / $0.01).",
+  "url": "https://8734-agrhopuym3zabe76nqja4zbw44.instabox.tech/funding/top",
+  "category": "services-endpoints",
+  "logo": null
+}
