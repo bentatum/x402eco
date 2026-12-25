@@ -1,0 +1,7 @@
+{
+  "name": "Baywick",
+  "description": "UK house price data for England and Wales, paid per call in USDC on Base",
+  "url": "https://www.baywick.co.uk/",
+  "category": "services-endpoints",
+  "logo": "/logos/baywick.png"
+}
