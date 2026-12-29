@@ -1,0 +1,7 @@
+{
+  "name": "VerifyProceed",
+  "description": "Pre-trade checks for agents: peg, liquidity, rug signals, RPC. Returns proceed, wait or block.",
+  "url": "https://verifyproceed.com",
+  "category": "services-endpoints",
+  "logo": "/logos/verifyproceed.svg"
+}
